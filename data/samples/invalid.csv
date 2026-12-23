@@ -1,0 +1,8 @@
+device,ip,mask,gateway,segment,scope
+R1-LAN,192.168.10.65,255.255.255.192,,Lab-A,Kampus
+PC-A,192.168.10.70,/26,192.168.10.1,Lab-A,Kampus
+PC-B,192.168.10.70,26,192.168.10.65,Lab-A,Kampus
+PC-C,192.168.10.98/27,,192.168.10.97,Lab-B,Kampus
+PC-D,192.168.10.162,255.0.255.0,192.168.10.161,Lab-C,Kampus
+R1-WAN,10.0.0.0/31,,,WAN,Kampus
+R2-WAN,10.0.0.1/31,,,WAN,Kampus
