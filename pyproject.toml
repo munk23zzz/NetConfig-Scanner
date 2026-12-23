@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netconfig-scanner"
+version = "0.1.0"
+description = "Offline IPv4 addressing and VLSM checks for CSV lab plans, in Indonesian and English"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+netconfig-scanner = "netconfig_scanner:main"
+
+[project.urls]
+Repository = "https://github.com/munk23zzz/NetConfig-Scanner"
+Issues = "https://github.com/munk23zzz/NetConfig-Scanner/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["netconfig_scanner"]
