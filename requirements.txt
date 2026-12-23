@@ -1,1 +1,2 @@
-
+# Python 3.11+ uses only the standard library for the CLI and tests.
+# Optional command-line installation from this directory: python -m pip install .
